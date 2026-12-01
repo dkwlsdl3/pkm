@@ -102,6 +102,7 @@ OSS (Object Storage Server) × N  ← 실제 데이터 저장
 - [[lustre-client-oss-same-node-deadlock]] — 클라이언트와 OSS를 같은 커널에 두면 메모리 압박에서 교착, OSS VM 분리 시 메모리 고정·ARC 상한
 - [[lustre-second-lnet-for-external-clients]] — 다른 IP망 클라이언트는 별도 LNet 망(`tcp1`) + `replace_nids`로 붙인다
 - [[wsl-mirrored-lnet-kernel-socket]] — WSL mirrored 모드에서 LNet 커널 소켓이 응답을 못 받는다(포트 등록 보조 프로세스·512~1023 방화벽)
+- [[lnet-net-name-collision-peer-health-alert]] — 다른 PC의 LNet 망 이름·대역이 서버 내부망과 겹치면 피어 건강값 경보가 매일 뜬다(`lnetctl peer del --force`, 망 이름 분리)
 
 ---
 

@@ -153,6 +153,8 @@ OS 노트 전반에서 반복되는 약어. 개별 노트에서 처음 만나면
 - [[tar-root-restores-archived-modes]] — root 의 GNU tar 는 `-p`·`--same-owner` 가 기본이라 해제 전 하드닝이 되돌아간다
 - [[rsync-delete-path-normalization]] — `--delete` 보호 목록은 경로 정규화 없이 뚫린다 + 원격 와일드카드는 셸에서 확장
 - [[rsync-checksum-verify-cost]] — `--checksum` 은 전량 읽기, 안전 확인은 원본 삭제 직전 dry-run 패스에만
+- [[mirror-backup-destination-marker]] — 미러 백업은 비어 있거나 자기 표식이 있는 대상에만, 판정은 rsync 종료 코드로·표식은 `P` 규칙으로 지킨다
+- [[ubuntu-userdel-zsys-polkit-prompt]] — Ubuntu `userdel` 이 `zsysctl userdata dissociate` 를 불러 polkit 인증 창을 띄운다, 시험 격리 안에서 가린다
 - [[binary-vs-decimal-byte-units]] — 1024 로 나눈 값에 TB 라벨을 붙이면 디스크 스펙과 어긋난다
 - [[statvfs-used-vs-df-reserved-blocks]] — `used = total - bavail` 은 root 예약분을 사용으로 센다(`df` 와 어긋남, `used + free < total` 이 정상)
 - [[dkms]] — 커널 업데이트 시 모듈 자동 재빌드
