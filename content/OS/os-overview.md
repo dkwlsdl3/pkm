@@ -135,6 +135,7 @@ OS 노트 전반에서 반복되는 약어. 개별 노트에서 처음 만나면
 ## 시스템
 
 - [[systemd-service]] — 서비스 파일 작성·주요 명령어
+- [[systemd-scope-blocked-storage-io]] — 원격 저장 작업을 별도 스코프로 옮겨 서비스 재시작 대기 분리
 - [[shell-sigtstp-background]] — 터미널 SIGTSTP로 백그라운드 프로세스가 정지되는 문제
 - [[shell-heredoc-pitfall]] — heredoc을 `&&`로 이어붙이면 종결자 오염, write 후 read-back 검증
 - [[pipefail-grep-q-sigpipe]] — `producer | grep -q`가 pipefail+SIGPIPE로 "찾았을 때 실패"하는 역전
